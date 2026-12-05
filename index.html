@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio</title>
+    <meta name="description" content="Portfólio de Matheus Alcântara, desenvolvedor Python e estudante de Ciência da Computação.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="topo">
+        <div class="container nav">
+            <a href="#inicio" class="logo"><span class="sigla">MA</span><span class="logo-nome">Matheus Alcântara</span></a>
+
+            <nav class="menu" id="menu">
+                <a href="#inicio" data-aba="inicio" data-i18n="menu_inicio">Início</a>
+                <a href="#projetos" data-aba="projetos" data-i18n="menu_projetos">Projetos</a>
+                <a href="#experiencias" data-aba="experiencias" data-i18n="menu_experiencias">Experiências</a>
+                <a href="#formacao" data-aba="formacao" data-i18n="menu_formacao">Formação</a>
+                <a href="#quem-sou" data-aba="quem-sou" data-i18n="menu_quem">Quem sou eu?</a>
+            </nav>
+
+            <div class="acoes">
+                <a href="#contato" class="botao-topo" data-i18n="menu_contato">Contato</a>
+                <div class="idioma">
+                    <button class="botao-topo" id="btn-idioma" aria-label="Idioma">PT ▾</button>
+                    <ul class="lista-idiomas" id="lista-idiomas" hidden>
+                        <li data-lang="pt">Português</li>
+                        <li data-lang="en">English</li>
+                        <li data-lang="es">Español</li>
+                    </ul>
+                </div>
+                <button class="hamburguer" id="hamburguer" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="aba" id="aba-inicio">
+            <div class="hero">
+                <div class="container hero-grid">
+                    <div>
+                        <p class="selo"><i></i><span data-i18n="inicio_selo">Aberto a estágio e vagas júnior em desenvolvimento</span></p>
+                        <h1>Matheus Alcântara</h1>
+                        <p class="local"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span data-i18n="inicio_local">Bauru, SP · disponível para remoto</span></p>
+                        <p class="cargo" data-i18n="inicio_cargo">Desenvolvedor · Dados e BI · Ciência da Computação (FIB, 2027)</p>
+                        <p class="frase" data-i18n="inicio_frase">Transformo processos manuais em automações simples e confiáveis. Gosto de entender o problema antes de escrever a primeira linha de código.</p>
+                        <div class="botoes">
+                            <a href="#projetos" class="btn btn-azul" data-i18n="inicio_ver_projetos">Ver projetos</a>
+                            <a href="curriculo.pdf" data-curriculo class="btn btn-borda" target="_blank" data-i18n="inicio_curriculo">Baixar currículo</a>
+                            <div class="redes">
+                                <a href="https://github.com/matheus-alcan" target="_blank">
+                                    <svg viewBox="0 0 24 24"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0C17.3 4.3 18.3 4.6 18.3 4.6c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg>
+                                    GitHub
+                                </a>
+                                <a href="https://www.linkedin.com/in/matheus-alc%C3%A2ntara-b93812234/" target="_blank">
+                                    <svg viewBox="0 0 24 24"><path d="M20.4 2H3.6A1.6 1.6 0 0 0 2 3.6v16.8A1.6 1.6 0 0 0 3.6 22h16.8a1.6 1.6 0 0 0 1.6-1.6V3.6A1.6 1.6 0 0 0 20.4 2zM8 19H5V9.5h3V19zM6.5 8.2a1.7 1.7 0 1 1 0-3.5 1.7 1.7 0 0 1 0 3.5zM19 19h-3v-4.6c0-1.1 0-2.5-1.5-2.5S12.8 13 12.8 14.3V19h-3V9.5h2.8v1.3h.1a3.1 3.1 0 0 1 2.8-1.5c3 0 3.5 2 3.5 4.5V19z"/></svg>
+                                    LinkedIn
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <img src="img/EU.jpeg" alt="Matheus Alcântara" class="foto-perfil">
+                </div>
+            </div>
+
+            <div class="faixa">
+                <div class="container faixa-conteudo">
+                    <b data-i18n="inicio_tecnologias">Tecnologias</b>
+                    <span class="chip">SQL</span>
+                    <span class="chip">Excel</span>
+                    <span class="chip">Power Query</span>
+                    <span class="chip">Power BI</span>
+                    <span class="chip">Python</span>
+                    <span class="chip">JavaScript</span>
+                    <span class="chip">Java</span>
+                    <span class="chip">Git</span>
+                    <span class="chip">C#</span>
+                </div>
+            </div>
+
+            <div class="container bloco">
+                <p class="rotulo" data-i18n="inicio_numeros">Em números</p>
+                <div class="numeros">
+                    <div class="numero"><strong>251</strong><p data-i18n="inicio_num1">horas de cursos e certificações no SENAI</p></div>
+                    <div class="numero"><strong>2027</strong><p data-i18n="inicio_num2">formatura em Ciência da Computação</p></div>
+                    <div class="numero"><strong data-i18n="inicio_num3_valor">2 anos</strong><p data-i18n="inicio_num3">de experiência profissional em empresa</p></div>
+                </div>
+            </div>
+
+            <div class="container bloco">
+                <div class="titulo-linha">
+                    <div>
+                        <p class="rotulo" data-i18n="inicio_destaques">Destaques</p>
+                        <h2 data-i18n="inicio_projetos_titulo">Projetos em destaque</h2>
+                    </div>
+                    <a href="#projetos" class="link" data-i18n="inicio_ver_todos">Ver todos os projetos →</a>
+                </div>
+                <div class="cards-3">
+                    <article class="card">
+                        <div class="codigo">
+                            <span class="k">SELECT</span> *<br>
+                            <span class="k">FROM</span> sandbox.sales_data<br>
+                            <span class="k">WHERE CONVERT</span>(DATE, record_date)<br>
+                            &nbsp;&nbsp;<span class="k">BETWEEN CASE</span><br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;<span class="k">WHEN</span> DAY(GETDATE()) = 1<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;<span class="k">THEN</span> DATEFROMPARTS(...)
+                        </div>
+                        <div class="card-corpo">
+                            <h3>sql-queries</h3>
+                            <p class="meta" data-i18n="dest_sql_meta">Banco de dados · Estudos</p>
+                            <p data-i18n="repo_sql">Consultas em SQL Server com bancos de escola, pedidos, streaming e tarefas, além de uma automação de datas para relatórios.</p>
+                            <div class="tags"><span>SQL Server</span><span>T-SQL</span></div>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <div class="codigo">
+                            <span class="k">const</span> valorEt = (distancia / etkm) * etanol;<br>
+                            <span class="k">const</span> valorGa = (distancia / gakm) * gasolina;<br>
+                            <span class="k">if</span> (valorEt &lt; valorGa) {<br>
+                            &nbsp;&nbsp;maisEconomico.innerHTML =<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;<span class="s">"O Etanol é mais barato"</span>;<br>
+                            }
+                        </div>
+                        <div class="card-corpo">
+                            <h3>Primeiro-JavaScript</h3>
+                            <p class="meta" data-i18n="dest_js_meta">Desenvolvimento web · Estudos</p>
+                            <p data-i18n="repo_js">Calculadora que compara o custo de etanol e gasolina em uma viagem, com validação dos campos.</p>
+                            <div class="tags"><span>JavaScript</span><span>HTML</span></div>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <div class="codigo">
+                            <span class="k">#include</span> &lt;iostream&gt;<br>
+                            <span class="k">using namespace</span> std;<br>
+                            <span class="k">int</span> main() {<br>
+                            &nbsp;&nbsp;<span class="k">unsigned long long</span> x = 4000000000;<br>
+                            &nbsp;&nbsp;cout &lt;&lt; <span class="s">"Hello word!"</span> &lt;&lt; endl;<br>
+                            &nbsp;&nbsp;<span class="k">return</span> 0;<br>
+                            }
+                        </div>
+                        <div class="card-corpo">
+                            <h3>C-</h3>
+                            <p class="meta" data-i18n="dest_cpp_meta">C++ · Estudos</p>
+                            <p data-i18n="repo_cpp">Primeiros passos em C++: tipos de dados e saída no console.</p>
+                            <div class="tags"><span>C++</span></div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="chamada">
+                    <div>
+                        <h3 data-i18n="chamada_titulo">Vamos conversar?</h3>
+                        <p data-i18n="chamada_texto">Busco minha primeira oportunidade como desenvolvedor. Respondo em até 24 horas.</p>
+                    </div>
+                    <div class="botoes">
+                        <a href="#contato" class="btn btn-azul" data-i18n="chamada_botao">Entrar em contato</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="aba" id="aba-projetos">
+            <div class="container cabecalho">
+                <p class="caminho"><span data-i18n="menu_inicio">Início</span> / <b data-i18n="menu_projetos">Projetos</b></p>
+                <h1 data-i18n="projetos_titulo">Projetos</h1>
+                <p data-i18n="projetos_texto">Projetos e exercícios que eu mesmo desenvolvi, da faculdade e dos estudos por conta própria.</p>
+            </div>
+            <div class="container">
+                <div class="repos-cabecalho primeiro">
+                    <h2 data-i18n="proj_destaque_titulo">Em destaque</h2>
+                </div>
+                <div class="cards-2">
+                    <article class="card">
+                        <div class="codigo">
+                            <span class="k">SELECT</span> *<br>
+                            <span class="k">FROM</span> sandbox.sales_data<br>
+                            <span class="k">WHERE CONVERT</span>(DATE, record_date)<br>
+                            &nbsp;&nbsp;<span class="k">BETWEEN CASE</span><br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;<span class="k">WHEN</span> DAY(GETDATE()) = 1<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;<span class="k">THEN</span> DATEFROMPARTS(...)
+                        </div>
+                        <div class="card-corpo">
+                            <h3>sql-queries</h3>
+                            <p class="meta" data-i18n="dest_sql_meta">Banco de dados · Estudos</p>
+                            <p data-i18n="repo_sql">Consultas em SQL Server com bancos de escola, pedidos, streaming e tarefas, além de uma automação de datas para relatórios.</p>
+                            <div class="tags"><span>SQL Server</span><span>T-SQL</span></div>
+                            <div class="links"><a href="https://github.com/matheus-alcan/sql-queries" target="_blank" data-i18n="repo_ver">Ver no GitHub ↗</a></div>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <div class="codigo">
+                            <span class="k">const</span> valorEt = (distancia / etkm) * etanol;<br>
+                            <span class="k">const</span> valorGa = (distancia / gakm) * gasolina;<br>
+                            <span class="k">if</span> (valorEt &lt; valorGa) {<br>
+                            &nbsp;&nbsp;maisEconomico.innerHTML =<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;<span class="s">"O Etanol é mais barato"</span>;<br>
+                            }
+                        </div>
+                        <div class="card-corpo">
+                            <h3>Primeiro-JavaScript</h3>
+                            <p class="meta" data-i18n="dest_js_meta">Desenvolvimento web · Estudos</p>
+                            <p data-i18n="repo_js">Calculadora que compara o custo de etanol e gasolina em uma viagem, com validação dos campos.</p>
+                            <div class="tags"><span>JavaScript</span><span>HTML</span></div>
+                            <div class="links"><a href="https://github.com/matheus-alcan/Primeiro-JavaScript" target="_blank" data-i18n="repo_ver">Ver no GitHub ↗</a></div>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <div class="codigo">
+                            <span class="k">#include</span> &lt;iostream&gt;<br>
+                            <span class="k">using namespace</span> std;<br>
+                            <span class="k">int</span> main() {<br>
+                            &nbsp;&nbsp;<span class="k">unsigned long long</span> x = 4000000000;<br>
+                            &nbsp;&nbsp;cout &lt;&lt; <span class="s">"Hello word!"</span> &lt;&lt; endl;<br>
+                            &nbsp;&nbsp;<span class="k">return</span> 0;<br>
+                            }
+                        </div>
+                        <div class="card-corpo">
+                            <h3>C-</h3>
+                            <p class="meta" data-i18n="dest_cpp_meta">C++ · Estudos</p>
+                            <p data-i18n="repo_cpp">Primeiros passos em C++: tipos de dados e saída no console.</p>
+                            <div class="tags"><span>C++</span></div>
+                            <div class="links"><a href="https://github.com/matheus-alcan/C-" target="_blank" data-i18n="repo_ver">Ver no GitHub ↗</a></div>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <div class="codigo">
+                            <span class="k">print</span>(<span class="s">"Olá, Mundo!"</span>)<br>
+                            nome = <span class="k">input</span>(<span class="s">"Qual é o seu nome?"</span>)<br>
+                            <span class="k">print</span>(<span class="s">"Oi,"</span>, nome + <span class="s">"!!!"</span>)
+                        </div>
+                        <div class="card-corpo">
+                            <h3>Python-1</h3>
+                            <p class="meta" data-i18n="dest_py_meta">Python · Estudos</p>
+                            <p data-i18n="repo_py1">Meu primeiro programa em Python: entrada e saída de dados no terminal.</p>
+                            <div class="tags"><span>Python</span></div>
+                            <div class="links"><a href="https://github.com/matheus-alcan/Python-1" target="_blank" data-i18n="repo_ver">Ver no GitHub ↗</a></div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="repos-cabecalho">
+                    <h2 data-i18n="repos_titulo">Outros repositórios</h2>
+                    <p data-i18n="repos_texto">Exercícios dos meus estudos, do começo da faculdade até hoje.</p>
+                </div>
+                <div class="repos">
+                    <a class="repo" href="https://github.com/matheus-alcan/Projetos-em-C" target="_blank">
+                        <h4><svg viewBox="0 0 16 16"><path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.71 1.71.75.75 0 0 1-1.06 1.06A2.49 2.49 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.71A2.5 2.5 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.25.25 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z"/></svg>Projetos-em-C</h4>
+                        <p data-i18n="repo_projc">Sistema de compras em C com menus, conversão de dólar para real, formas de pagamento e opções de entrega.</p>
+                        <div class="repo-rodape"><span class="lingua"><i style="background:#555555"></i>C</span><span class="repo-link" data-i18n="repo_ver">Ver no GitHub ↗</span></div>
+                    </a>
+                </div>
+
+                <div class="repos-cabecalho">
+                    <h2 data-i18n="proj_grupo_titulo">Trabalho em grupo</h2>
+                </div>
+                <div class="cards-2">
+                    <article class="card">
+                        <div class="codigo alto">
+                            <span class="k">expedicao</span> Fossa {<br>
+                            &nbsp;&nbsp;<span class="k">cardume</span> prof = 0 <span class="k">limite</span> 0 <span class="k">ate</span> 11000;<br>
+                            &nbsp;&nbsp;<span class="k">patrulhar</span> (prof &lt; 10000) <span class="k">maximo</span> 20 {<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;prof = prof + 500;<br>
+                            &nbsp;&nbsp;}<br>}<br>
+                            <span class="cm">&gt;&gt;&gt; MERGULHO AUTORIZADO</span>
+                        </div>
+                        <div class="card-corpo">
+                            <h3>Abissal <span class="status ok" data-i18n="status_ok">Concluído</span></h3>
+                            <p class="meta" data-i18n="proj_abissal_meta">Compiladores · FIB · Trabalho em grupo · 2026</p>
+                            <dl class="detalhes">
+                                <dt data-i18n="det_problema">Problema</dt><dd data-i18n="proj_abissal_problema">Programas de sistemas críticos não podem descobrir erros só na execução.</dd>
+                                <dt data-i18n="det_solucao">Solução</dt><dd data-i18n="proj_abissal_solucao">Linguagem com análise léxica, sintática e uma inspeção que calcula a faixa de valores de cada variável.</dd>
+                                <dt data-i18n="det_aprendi">Aprendi</dt><dd data-i18n="proj_abissal_aprendi">Gramáticas, análise descendente recursiva e verificação estática.</dd>
+                            </dl>
+                            <div class="tags"><span>Java</span><span data-i18n="tag_compiladores">Compiladores</span></div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="aba" id="aba-experiencias">
+            <div class="container cabecalho">
+                <p class="caminho"><span data-i18n="menu_inicio">Início</span> / <b data-i18n="menu_experiencias">Experiências</b></p>
+                <h1 data-i18n="exp_titulo">Experiências profissionais</h1>
+                <p data-i18n="exp_texto">Onde trabalhei e o que entreguei. Resultados com números sempre que possível.</p>
+            </div>
+            <div class="container">
+                <div class="linha-tempo">
+                    <div class="evento">
+                        <div class="evento-card">
+                            <div class="evento-topo">
+                                <h3 data-i18n="exp1_cargo">Assistente de Planejamento (BI)</h3>
+                                <div class="quando"><b data-i18n="exp1_quando">06/2025 – atual</b><span data-i18n="tempo_integral">Tempo integral</span></div>
+                            </div>
+                            <p class="empresa">Concilig · Bauru, SP</p>
+                            <ul>
+                                <li data-i18n="exp1_item1">Desenvolvi queries SQL e fluxos no Power Query que automatizaram demandas manuais, como a coleta e o tratamento de datas</li>
+                                <li data-i18n="exp1_item2">Analiso dados em banco SQL Server e trato as bases em Excel avançado</li>
+                                <li data-i18n="exp1_item3">Transformo os dados analisados em informações que apoiam a definição das estratégias de cobrança de crédito</li>
+                            </ul>
+                            <div class="tags"><span>SQL Server</span><span>Excel</span><span>Power Query</span></div>
+                        </div>
+                    </div>
+                    <div class="evento antigo">
+                        <div class="evento-card">
+                            <div class="evento-topo">
+                                <h3 data-i18n="exp2_cargo">Assistente de Control Desk</h3>
+                                <div class="quando"><b data-i18n="exp2_quando">03/2025 – 06/2025</b><span data-i18n="tempo_integral">Tempo integral</span></div>
+                            </div>
+                            <p class="empresa">Concilig · Bauru, SP</p>
+                            <ul>
+                                <li data-i18n="exp2_item1">Colaborei no monitoramento e segmentação de campanhas de cobrança, otimizando a performance das operações</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="evento antigo">
+                        <div class="evento-card">
+                            <div class="evento-topo">
+                                <h3 data-i18n="exp3_cargo">Estagiário de Suporte de TI</h3>
+                                <div class="quando"><b data-i18n="exp3_quando">12/2024 – 03/2025</b></div>
+                            </div>
+                            <p class="empresa" data-i18n="exp3_empresa">INSS · Bauru, SP</p>
+                            <ul>
+                                <li data-i18n="exp3_item1">Manutenção de computadores e suporte a usuários</li>
+                                <li data-i18n="exp3_item2">Suporte à rede via linha de comando (CMD)</li>
+                                <li data-i18n="exp3_item3">Atualização de softwares e configuração de sistemas operacionais</li>
+                            </ul>
+                            <div class="tags"><span>Windows</span><span>Hardware</span><span>CMD</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="chamada">
+                    <div>
+                        <h3 data-i18n="exp_cv_titulo">Quer ver o currículo completo?</h3>
+                        <p data-i18n="exp_cv_texto">Versão em PDF.</p>
+                    </div>
+                    <div class="botoes"><a href="curriculo.pdf" data-curriculo target="_blank" class="btn btn-azul" data-i18n="inicio_curriculo">Baixar currículo</a></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="aba" id="aba-formacao">
+            <div class="container cabecalho">
+                <p class="caminho"><span data-i18n="menu_inicio">Início</span> / <b data-i18n="menu_formacao">Formação</b></p>
+                <h1 data-i18n="form_titulo">Formação</h1>
+                <p data-i18n="form_texto">Graduação, cursos e certificações, dos mais relevantes para a área de tecnologia aos complementares.</p>
+            </div>
+            <div class="container">
+                <p class="rotulo" data-i18n="form_graduacao">Graduação</p>
+                <div class="graduacao">
+                    <div class="icone-grande">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="#0078D4" stroke-width="2"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg>
+                    </div>
+                    <div>
+                        <h3 data-i18n="form_curso">Bacharelado em Ciência da Computação</h3>
+                        <p data-i18n="form_faculdade">Faculdades Integradas de Bauru (FIB) · 2024 – 2027</p>
+                        <p class="materias" data-i18n="form_materias">Destaques: Compiladores, Estruturas de Dados, Engenharia de Software, Desenvolvimento de Jogos.</p>
+                    </div>
+                    <div class="progresso">
+                        <small><span data-i18n="form_progresso">Progresso</span><span data-i18n="form_ultimo_ano">Formatura em 2027</span></small>
+                        <div class="barra"><i></i></div>
+                    </div>
+                </div>
+
+                <p class="rotulo espaco" data-i18n="form_cursos">Cursos e certificações</p>
+                <p class="total-cursos" data-i18n="form_total">18 certificados · 251 horas no SENAI · 4 anos de inglês</p>
+                <div class="filtros" id="filtros-certificados">
+                    <button class="ativo" data-filtro="destaque" data-i18n="filtro_destaques">Destaques</button>
+                    <button data-filtro="programacao" data-i18n="cat_programacao">Programação e Dados</button>
+                    <button data-filtro="redes" data-i18n="cat_redes">Redes e Nuvem</button>
+                    <button data-filtro="seguranca" data-i18n="cat_seguranca">Segurança e Privacidade</button>
+                    <button data-filtro="inovacao" data-i18n="cat_inovacao">Inovação e Negócios</button>
+                    <button data-filtro="idiomas" data-i18n="cat_idiomas">Idiomas</button>
+                    <button data-filtro="todos" data-i18n="filtro_todos">Todos</button>
+                </div>
+                <div class="cards-3" id="lista-certificados">
+                    <div class="certificado" data-categoria="programacao destaque">
+                        <div class="cert-topo"><span class="area" data-i18n="cat_programacao">Programação e Dados</span><small>20h · 2024</small></div>
+                        <b data-i18n="c_powerbi">Power BI</b>
+                        <small>SENAI</small>
+                        <a href="docs/certificados/power-bi.pdf" target="_blank" data-i18n="ver_certificado">Ver certificado ↗</a>
+                    </div>
+                    <div class="certificado" data-categoria="programacao destaque">
+                        <div class="cert-topo"><span class="area" data-i18n="cat_programacao">Programação e Dados</span><small>20h · 2025</small></div>
+                        <b data-i18n="c_excel">Excel Básico</b>
+                        <small>SENAI</small>
+                        <a href="docs/certificados/excel-basico.pdf" target="_blank" data-i18n="ver_certificado">Ver certificado ↗</a>
+                    </div>
+                    <div class="certificado" data-categoria="programacao destaque">
+                        <div class="cert-topo"><span class="area" data-i18n="cat_programacao">Programação e Dados</span><small>30h · 2024</small></div>
+                        <b data-i18n="c_python">Fundamentos do Python</b>
+                        <small>SENAI</small>
+                        <a href="docs/certificados/fundamentos-do-python.pdf" target="_blank" data-i18n="ver_certificado">Ver certificado ↗</a>
+                    </div>
+                    <div class="certificado" data-categoria="programacao destaque">
+                        <div class="cert-topo"><span class="area" data-i18n="cat_programacao">Programação e Dados</span><small>2024</small></div>
+                        <b data-i18n="c_cisco">Fundamentos do Python 1 – Cisco Networking Academy</b>
+                        <small>Cisco Networking Academy</small>
+                        <a href="docs/certificados/cisco-fundamentos-do-python.pdf" target="_blank" data-i18n="ver_certificado">Ver certificado ↗</a>
+                    </div>
+                    <div class="certificado" data-categoria="redes destaque">
+                        <div class="cert-topo"><span class="area" data-i18n="cat_redes">Redes e Nuvem</span><small>40h · 2025</small></div>
+                        <b data-i18n="c_aws">Implantação de Serviços em Nuvem – AWS Cloud Practitioner Foundational</b>
+                        <small>SENAI</small>
+                        <a href="docs/certificados/aws-cloud-practitioner.pdf" target="_blank" data-i18n="ver_certificado">Ver certificado ↗</a>
+                    </div>
+                    <div class="certificado" data-categoria="idiomas destaque">
+                        <div class="cert-topo"><span class="area" data-i18n="cat_idiomas">Idiomas</span><small data-i18n="c_anos_ingles">4 anos · 2015 – 2019</small></div>
+                        <b data-i18n="c_ingles">Inglês – nível Pre-Intermediate</b>
+                        <small>Focus Idiomas</small>
+                        <a href="docs/certificados/ingles-focus-idiomas.pdf" target="_blank" data-i18n="ver_certificado">Ver certificado ↗</a>
+                    </div>
+                    <div class="certificado" data-categoria="programacao">
+                        <div class="cert-topo"><span class="area" data-i18n="cat_programacao">Programação e Dados</span><small>14h · 2024</small></div>
+                        <b data-i18n="c_logica">Lógica de Programação</b>
+                        <small>SENAI</small>
+                        <a href="docs/certificados/logica-de-programacao.pdf" target="_blank" data-i18n="ver_certificado">Ver certificado ↗</a>
+                    </div>
+                    <div class="certificado" data-categoria="redes">
+                        <div class="cert-topo"><span class="area" data-i18n="cat_redes">Redes e Nuvem</span><small>32h · 2025</small></div>
+                        <b data-i18n="c_wireless">Implantação de Rede Wireless</b>
+                        <small>SENAI</small>
+                        <a href="docs/certificados/implantacao-de-rede-wireless.pdf" target="_blank" data-i18n="ver_certificado">Ver certificado ↗</a>
+                    </div>
+                    <div class="certificado" data-categoria="redes">
+                        <div class="cert-topo"><span class="area" data-i18n="cat_redes">Redes e Nuvem</span><small>20h · 2026</small></div>
+                        <b data-i18n="c_datacenter">Desvendando Data Centers</b>
+                        <small>SENAI</small>
+                        <a href="docs/certificados/desvendando-data-centers.pdf" target="_blank" data-i18n="ver_certificado">Ver certificado ↗</a>
+                    </div>
+                    <div class="certificado" data-categoria="seguranca">
+                        <div class="cert-topo"><span class="area" data-i18n="cat_seguranca">Segurança e Privacidade</span><small>4h · 2024</small></div>
+                        <b data-i18n="c_seguranca">Por Dentro da Segurança Cibernética</b>
+                        <small>SENAI</small>
+                        <a href="docs/certificados/seguranca-cibernetica.pdf" target="_blank" data-i18n="ver_certificado">Ver certificado ↗</a>
+                    </div>
+                    <div class="certificado" data-categoria="redes">
+                        <div class="cert-topo"><span class="area" data-i18n="cat_redes">Redes e Nuvem</span><small>15h · 2024</small></div>
+                        <b data-i18n="c_5g">Desvendando o 5G</b>
+                        <small>SENAI</small>
+                        <a href="docs/certificados/desvendando-o-5g.pdf" target="_blank" data-i18n="ver_certificado">Ver certificado ↗</a>
+                    </div>
+                    <div class="certificado" data-categoria="redes">
+                        <div class="cert-topo"><span class="area" data-i18n="cat_redes">Redes e Nuvem</span><small>14h · 2024</small></div>
+                        <b data-i18n="c_tic">Tecnologia da Informação e Comunicação</b>
+                        <small>SENAI</small>
+                        <a href="docs/certificados/tecnologia-da-informacao-e-comunicacao.pdf" target="_blank" data-i18n="ver_certificado">Ver certificado ↗</a>
+                    </div>
+                    <div class="certificado" data-categoria="seguranca">
+                        <div class="cert-topo"><span class="area" data-i18n="cat_seguranca">Segurança e Privacidade</span><small>4h · 2024</small></div>
+                        <b data-i18n="c_incidentes">Prevenção e Reação aos Incidentes Cibernéticos</b>
+                        <small>SENAI</small>
+                        <a href="docs/certificados/incidentes-ciberneticos.pdf" target="_blank" data-i18n="ver_certificado">Ver certificado ↗</a>
+                    </div>
+                    <div class="certificado" data-categoria="seguranca">
+                        <div class="cert-topo"><span class="area" data-i18n="cat_seguranca">Segurança e Privacidade</span><small>4h · 2024</small></div>
+                        <b data-i18n="c_lgpd">Privacidade e Proteção de Dados (LGPD)</b>
+                        <small>SENAI</small>
+                        <a href="docs/certificados/privacidade-e-protecao-de-dados-lgpd.pdf" target="_blank" data-i18n="ver_certificado">Ver certificado ↗</a>
+                    </div>
+                    <div class="certificado" data-categoria="seguranca">
+                        <div class="cert-topo"><span class="area" data-i18n="cat_seguranca">Segurança e Privacidade</span><small>4h · 2024</small></div>
+                        <b data-i18n="c_anpd">Regulamentação da LGPD e Atuação da ANPD</b>
+                        <small>SENAI</small>
+                        <a href="docs/certificados/regulamentacao-da-lgpd-e-anpd.pdf" target="_blank" data-i18n="ver_certificado">Ver certificado ↗</a>
+                    </div>
+                    <div class="certificado" data-categoria="inovacao">
+                        <div class="cert-topo"><span class="area" data-i18n="cat_inovacao">Inovação e Negócios</span><small>4h · 2024</small></div>
+                        <b data-i18n="c_ia">Ética na Inteligência Artificial</b>
+                        <small>SENAI</small>
+                        <a href="docs/certificados/etica-na-inteligencia-artificial.pdf" target="_blank" data-i18n="ver_certificado">Ver certificado ↗</a>
+                    </div>
+                    <div class="certificado" data-categoria="inovacao">
+                        <div class="cert-topo"><span class="area" data-i18n="cat_inovacao">Inovação e Negócios</span><small>14h · 2024</small></div>
+                        <b data-i18n="c_propriedade">Propriedade Intelectual</b>
+                        <small>SENAI</small>
+                        <a href="docs/certificados/propriedade-intelectual.pdf" target="_blank" data-i18n="ver_certificado">Ver certificado ↗</a>
+                    </div>
+                    <div class="certificado" data-categoria="inovacao">
+                        <div class="cert-topo"><span class="area" data-i18n="cat_inovacao">Inovação e Negócios</span><small>12h · 2026</small></div>
+                        <b data-i18n="c_cx">Soluções em Customer Experience</b>
+                        <small>SENAI</small>
+                        <a href="docs/certificados/customer-experience.pdf" target="_blank" data-i18n="ver_certificado">Ver certificado ↗</a>
+                    </div>
+                    <div class="certificado meta-cert" data-categoria="redes destaque">
+                        <div class="cert-topo"><span class="area" data-i18n="cert_meta">Meta 2027</span><small data-i18n="cert_estudando">em estudo</small></div>
+                        <b>Microsoft Azure Fundamentals (AZ-900)</b>
+                        <small>Microsoft Learn</small>
+                        <a href="https://learn.microsoft.com/credentials/certifications/azure-fundamentals/" target="_blank" data-i18n="ver_detalhes">Ver detalhes ↗</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="aba" id="aba-quem-sou">
+            <div class="container cabecalho">
+                <p class="caminho"><span data-i18n="menu_inicio">Início</span> / <b data-i18n="menu_quem">Quem sou eu?</b></p>
+                <h1 data-i18n="menu_quem">Quem sou eu?</h1>
+                <p data-i18n="quem_sub">Um pouco da pessoa por trás do código.</p>
+            </div>
+            <div class="container quem">
+                <figure>
+                    <img src="img/foto-pessoal.jpg" alt="Matheus Alcântara">
+                    <figcaption data-i18n="quem_legenda">Fora do código: jogos de tabuleiro, enigmas e mistério.</figcaption>
+                </figure>
+                <div class="quem-texto">
+                    <p data-i18n="quem_p1">Sou o Matheus, estudo Ciência da Computação na FIB, em Bauru, com formatura prevista para 2027. Trabalho durante o dia e estudo à noite, e essa rotina me ensinou a ser organizado, a priorizar e a entregar no prazo.</p>
+                    <p data-i18n="quem_p2">Gosto de problemas que parecem enigmas: entender as regras, testar hipóteses e encontrar a solução mais simples. É o mesmo que me atrai nos jogos de tabuleiro e o que eu busco quando programo.</p>
+                    <p data-i18n="quem_p3">Meu foco hoje é dados e automação com SQL, Excel e Power Query, e estou evoluindo em Python e C#. Meu objetivo é crescer como desenvolvedor em uma grande empresa de tecnologia, como a Microsoft.</p>
+
+                    <h3 data-i18n="quem_valores">O que me define no trabalho</h3>
+                    <div class="valores">
+                        <div class="valor"><b data-i18n="valor1">Organização</b><span data-i18n="valor1_txt">Rotina de trabalho e faculdade em dia.</span></div>
+                        <div class="valor"><b data-i18n="valor2">Curiosidade</b><span data-i18n="valor2_txt">Participei da criação de uma linguagem de programação na faculdade.</span></div>
+                        <div class="valor"><b data-i18n="valor3">Persistência</b><span data-i18n="valor3_txt">Problema difícil vira desafio, não desculpa.</span></div>
+                        <div class="valor"><b data-i18n="valor4">Comunicação</b><span data-i18n="valor4_txt">Explico o técnico de um jeito simples.</span></div>
+                    </div>
+
+                    <h3 data-i18n="quem_interesses">Interesses</h3>
+                    <div class="interesses">
+                        <span data-i18n="int1">Jogos de tabuleiro</span>
+                        <span data-i18n="int2">Escape rooms</span>
+                        <span data-i18n="int3">Automação</span>
+                        <span data-i18n="int4">Inteligência artificial</span>
+                        <span data-i18n="int5">Desenvolvimento de jogos</span>
+                    </div>
+
+                    <h3 data-i18n="quem_livros">Livros que me marcaram</h3>
+                    <div class="livros">
+                        <figure class="livro" tabindex="0">
+                            <div class="capa">
+                                <img src="img/livros/como-fazer-amigos.jpg" alt="Como Fazer Amigos e Influenciar Pessoas" loading="lazy">
+                                <p data-i18n="livro1_txt">Confiança para conversar com qualquer pessoa.</p>
+                            </div>
+                            <figcaption data-i18n="livro1">Como Fazer Amigos e Influenciar Pessoas</figcaption>
+                        </figure>
+                        <figure class="livro" tabindex="0">
+                            <div class="capa">
+                                <img src="img/livros/o-corpo-fala.jpg" alt="O Corpo Fala" loading="lazy">
+                                <p data-i18n="livro2_txt">Ler a linguagem corporal para saber quando mudar de assunto.</p>
+                            </div>
+                            <figcaption data-i18n="livro2">O Corpo Fala</figcaption>
+                        </figure>
+                        <figure class="livro" tabindex="0">
+                            <div class="capa">
+                                <img src="img/livros/arte-da-guerra.jpg" alt="A Arte da Guerra" loading="lazy">
+                                <p data-i18n="livro3_txt">Estratégia para cada tipo de situação.</p>
+                            </div>
+                            <figcaption data-i18n="livro3">A Arte da Guerra</figcaption>
+                        </figure>
+                        <figure class="livro" tabindex="0">
+                            <div class="capa">
+                                <img src="img/livros/pai-rico-pai-pobre.jpg" alt="Pai Rico, Pai Pobre" loading="lazy">
+                                <p data-i18n="livro4_txt">A diferença entre gasto e investimento.</p>
+                            </div>
+                            <figcaption data-i18n="livro4">Pai Rico, Pai Pobre</figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="aba" id="aba-contato">
+            <div class="container cabecalho">
+                <p class="caminho"><span data-i18n="menu_inicio">Início</span> / <b data-i18n="menu_contato">Contato</b></p>
+                <h1 data-i18n="contato_titulo">Vamos conversar?</h1>
+                <p data-i18n="contato_texto">Estou buscando minha primeira oportunidade como desenvolvedor. Escolha o canal que preferir, respondo em até 24 horas.</p>
+            </div>
+            <div class="container contatos">
+                <a class="contato" href="mailto:matheusalcantara.pereira01@gmail.com">
+                    <span class="icone-grande"><svg viewBox="0 0 24 24" fill="none" stroke="#0078D4" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+                    <span><small>E-mail</small><b>matheusalcantara.pereira01@gmail.com</b></span>
+                </a>
+                <a class="contato" href="https://www.linkedin.com/in/matheus-alc%C3%A2ntara-b93812234/" target="_blank">
+                    <span class="icone-grande"><svg viewBox="0 0 24 24" fill="#0078D4"><path d="M20.4 2H3.6A1.6 1.6 0 0 0 2 3.6v16.8A1.6 1.6 0 0 0 3.6 22h16.8a1.6 1.6 0 0 0 1.6-1.6V3.6A1.6 1.6 0 0 0 20.4 2zM8 19H5V9.5h3V19zM6.5 8.2a1.7 1.7 0 1 1 0-3.5 1.7 1.7 0 0 1 0 3.5zM19 19h-3v-4.6c0-1.1 0-2.5-1.5-2.5S12.8 13 12.8 14.3V19h-3V9.5h2.8v1.3h.1a3.1 3.1 0 0 1 2.8-1.5c3 0 3.5 2 3.5 4.5V19z"/></svg></span>
+                    <span><small>LinkedIn</small><b>linkedin.com/in/matheus-alcântara</b></span>
+                </a>
+                <a class="contato" href="https://github.com/matheus-alcan" target="_blank">
+                    <span class="icone-grande"><svg viewBox="0 0 24 24" fill="#0078D4"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0C17.3 4.3 18.3 4.6 18.3 4.6c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg></span>
+                    <span><small>GitHub</small><b>github.com/matheus-alcan</b></span>
+                </a>
+                <a class="contato" href="https://wa.me/5514997685724" target="_blank">
+                    <span class="icone-grande"><svg viewBox="0 0 24 24" fill="none" stroke="#0078D4" stroke-width="2"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12z"/></svg></span>
+                    <span><small>WhatsApp</small><b>(14) 99768-5724</b></span>
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="rodape">
+        <div class="container rodape-conteudo">
+            <span>© 2026 Matheus Alcântara · Bauru, SP</span>
+            <span data-i18n="rodape_feito">Feito por mim com HTML, CSS e JavaScript</span>
+        </div>
+    </footer>
+
+    <script src="js/traducoes.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
