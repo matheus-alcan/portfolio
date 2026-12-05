@@ -1,6 +1,6 @@
 const textos = {
     pt: {
-        titulo_pagina: "Portfólio",
+        titulo_pagina: "Matheus Alcântara | Portfólio",
         menu_inicio: "Início",
         menu_projetos: "Projetos",
         menu_experiencias: "Experiências",
@@ -65,8 +65,9 @@ const textos = {
 
 
         exp_titulo: "Experiências profissionais",
-        exp_texto: "Onde trabalhei e o que entreguei. Resultados com números sempre que possível.",
+        exp_texto: "Onde trabalhei e o que entreguei.",
         tempo_integral: "Tempo integral",
+        estagio: "Estágio",
         exp1_cargo: "Assistente de Planejamento (BI)",
         exp1_quando: "06/2025 – atual",
         exp1_item1: "Desenvolvi queries SQL e fluxos no Power Query que automatizaram demandas manuais, como a coleta e o tratamento de datas",
@@ -74,7 +75,7 @@ const textos = {
         exp1_item3: "Transformo os dados analisados em informações que apoiam a definição das estratégias de cobrança de crédito",
         exp2_cargo: "Assistente de Control Desk",
         exp2_quando: "03/2025 – 06/2025",
-        exp2_item1: "Colaborei no monitoramento e segmentação de campanhas de cobrança, otimizando a performance das operações",
+        exp2_item1: "Monitorei e segmentei campanhas de cobrança, contribuindo para a performance das operações",
         exp3_cargo: "Estagiário de Suporte de TI",
         exp3_quando: "12/2024 – 03/2025",
         exp3_empresa: "INSS · Bauru, SP",
@@ -101,7 +102,7 @@ const textos = {
         cat_inovacao: "Inovação e Negócios",
         cat_idiomas: "Idiomas",
         c_cisco: "Fundamentos do Python 1 – Cisco Networking Academy",
-        c_ingles: "Inglês – nível Pre-Intermediate",
+        c_ingles: "Inglês – nível Pré-intermediário",
         c_anos_ingles: "4 anos · 2015 – 2019",
         c_aws: "Implantação de Serviços em Nuvem – AWS Cloud Practitioner Foundational",
         c_python: "Fundamentos do Python",
@@ -120,7 +121,6 @@ const textos = {
         c_propriedade: "Propriedade Intelectual",
         c_cx: "Soluções em Customer Experience",
         cert_meta: "Meta 2027",
-        cert_estudando: "em estudo",
         ver_certificado: "Ver certificado ↗",
         ver_detalhes: "Ver detalhes ↗",
 
@@ -160,7 +160,7 @@ const textos = {
     },
 
     en: {
-        titulo_pagina: "Portfolio",
+        titulo_pagina: "Matheus Alcântara | Portfolio",
         menu_inicio: "Home",
         menu_projetos: "Projects",
         menu_experiencias: "Experience",
@@ -225,8 +225,9 @@ const textos = {
 
 
         exp_titulo: "Work experience",
-        exp_texto: "Where I've worked and what I delivered. Results with numbers whenever possible.",
+        exp_texto: "Where I've worked and what I delivered.",
         tempo_integral: "Full-time",
+        estagio: "Internship",
         exp1_cargo: "Planning Assistant (BI)",
         exp1_quando: "06/2025 – present",
         exp1_item1: "Developed SQL queries and Power Query workflows that automated manual tasks, such as collecting and processing dates",
@@ -234,7 +235,7 @@ const textos = {
         exp1_item3: "Turn analyzed data into insights that support credit collection strategies",
         exp2_cargo: "Control Desk Assistant",
         exp2_quando: "03/2025 – 06/2025",
-        exp2_item1: "Helped monitor and segment collection campaigns, improving operational performance",
+        exp2_item1: "Monitored and segmented collection campaigns, contributing to operational performance",
         exp3_cargo: "IT Support Intern",
         exp3_quando: "12/2024 – 03/2025",
         exp3_empresa: "INSS · Bauru, Brazil",
@@ -280,7 +281,6 @@ const textos = {
         c_propriedade: "Intellectual Property",
         c_cx: "Customer Experience Solutions",
         cert_meta: "2027 goal",
-        cert_estudando: "studying",
         ver_certificado: "View certificate ↗",
         ver_detalhes: "View details ↗",
 
@@ -320,7 +320,7 @@ const textos = {
     },
 
     es: {
-        titulo_pagina: "Portafolio",
+        titulo_pagina: "Matheus Alcântara | Portafolio",
         menu_inicio: "Inicio",
         menu_projetos: "Proyectos",
         menu_experiencias: "Experiencia",
@@ -385,8 +385,9 @@ const textos = {
 
 
         exp_titulo: "Experiencia profesional",
-        exp_texto: "Dónde trabajé y qué entregué. Resultados con números siempre que sea posible.",
+        exp_texto: "Dónde trabajé y qué entregué.",
         tempo_integral: "Tiempo completo",
+        estagio: "Pasantía",
         exp1_cargo: "Asistente de Planificación (BI)",
         exp1_quando: "06/2025 – actual",
         exp1_item1: "Desarrollé consultas SQL y flujos en Power Query que automatizaron tareas manuales, como la recopilación y el tratamiento de fechas",
@@ -394,7 +395,7 @@ const textos = {
         exp1_item3: "Transformo los datos analizados en información que apoya la definición de estrategias de cobranza de crédito",
         exp2_cargo: "Asistente de Control Desk",
         exp2_quando: "03/2025 – 06/2025",
-        exp2_item1: "Colaboré en el monitoreo y la segmentación de campañas de cobranza, optimizando el rendimiento de las operaciones",
+        exp2_item1: "Monitoreé y segmenté campañas de cobranza, contribuyendo al rendimiento de las operaciones",
         exp3_cargo: "Pasante de Soporte de TI",
         exp3_quando: "12/2024 – 03/2025",
         exp3_empresa: "INSS · Bauru, Brasil",
@@ -421,7 +422,7 @@ const textos = {
         cat_inovacao: "Innovación y Negocios",
         cat_idiomas: "Idiomas",
         c_cisco: "Fundamentos de Python 1 – Cisco Networking Academy",
-        c_ingles: "Inglés – nivel Pre-Intermediate",
+        c_ingles: "Inglés – nivel Pre-intermedio",
         c_anos_ingles: "4 años · 2015 – 2019",
         c_aws: "Implementación de Servicios en la Nube – AWS Cloud Practitioner Foundational",
         c_python: "Fundamentos de Python",
@@ -440,7 +441,6 @@ const textos = {
         c_propriedade: "Propiedad Intelectual",
         c_cx: "Soluciones en Customer Experience",
         cert_meta: "Meta 2027",
-        cert_estudando: "estudiando",
         ver_certificado: "Ver certificado ↗",
         ver_detalhes: "Ver detalles ↗",
 
